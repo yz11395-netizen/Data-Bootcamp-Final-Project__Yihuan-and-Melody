@@ -14,5 +14,5 @@ This project asks how to establish a reliable nightly price benchmark for 30-nig
 | `02_NYC_Airbnb_Modeling.ipynb` | Compares prediction models and tests whether listing descriptions improve accuracy. |
 | `nyc_airbnb_30_night_input.csv` | Prepared dataset used by both notebooks. |
 | `listings.csv.gz` | Original NYC listings snapshot downloaded from Inside Airbnb. |
-| `data/minilm_features.csv.gz` | Precomputed MiniLM embeddings for the listing-description experiment. |
+| `minilm_features.csv.gz` | Precomputed MiniLM embeddings for the listing-description experiment. |
 | `Final paper.pdf` | Full report with methods, results, limitations, and next steps. |
